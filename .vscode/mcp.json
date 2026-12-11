@@ -1,0 +1,9 @@
+{
+  "servers": {
+    "mtg-commander": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/mtg-mcp/mtg-mcp",
+      "args": []
+    }
+  }
+}

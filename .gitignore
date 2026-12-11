@@ -1,0 +1,7 @@
+# Datos personales del usuario (mazos, colección, etc.)
+# Puede ser una carpeta normal o un repositorio Git independiente.
+data/
+
+# Archivos del sistema / editor
+.DS_Store
+Thumbs.db

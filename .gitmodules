@@ -1,0 +1,3 @@
+[submodule "mtg-mcp"]
+	path = mtg-mcp
+	url = https://github.com/nathanmartins/mtg-mcp.git
