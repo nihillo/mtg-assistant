@@ -1,0 +1,10 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "mtg-commander": {
+      "type": "local",
+      "command": ["./mtg-mcp/mtg-mcp"],
+      "enabled": true
+    }
+  }
+}

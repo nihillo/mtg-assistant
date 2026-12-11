@@ -4,7 +4,8 @@ Espacio de trabajo para gestionar, validar y analizar mazos de **Magic: The Gath
 
 ## Estructura
 
-- `GEMINI.md` y `.agents/skills/`: instrucciones y skills del agente (`sync-moxfield`, `reconcile-deck`, `evaluate-card`).
+- `AGENTS.md` (y `CLAUDE.md` como referencia): instrucciones del proyecto compartidas entre asistentes.
+- `.agents/skills/` (con enlace en `.claude/skills`): skills reutilizables (`sync-moxfield`, `reconcile-deck`, `evaluate-card`).
 - `mtg-mcp/`: submódulo de terceros con el servidor MCP.
 - `data/`: datos personales del usuario (`data/decks/`, etc.). Ignorada por este repositorio para que puedas usarla como carpeta normal o como tu propio repositorio Git privado.
 
@@ -79,7 +80,20 @@ Sigue exactamente los mismos pasos que en **Linux** (`make setup`).
 
 ---
 
-## Configurar el servidor MCP en Antigravity
+## Configurar el servidor MCP y compatibilidad multi-agente
+
+El proyecto está preparado para funcionar con distintos asistentes sin duplicar reglas ni skills:
+
+| Asistente | Instrucciones | Skills | Configuración MCP |
+| :--- | :--- | :--- | :--- |
+| **Antigravity** | `AGENTS.md` | `.agents/skills/` | `~/.gemini/config/mcp_config.json` |
+| **GitHub Copilot (VS Code)** | `AGENTS.md` | `.agents/skills/` | `.vscode/mcp.json` *(incluido)* |
+| **Claude Code** | `CLAUDE.md` (`@AGENTS.md`) | `.claude/skills` *(enlace)* | `.mcp.json` *(incluido)* |
+| **OpenCode** | `AGENTS.md` | `.agents/skills/` | `opencode.json` *(incluido)* |
+
+> **Nota en Windows nativo**: los archivos `.vscode/mcp.json`, `.mcp.json` y `opencode.json` apuntan a `mtg-mcp/mtg-mcp`. En Windows nativo debes cambiar la ruta del ejecutable a `mtg-mcp.exe` (por ejemplo `./mtg-mcp/mtg-mcp.exe`). Si Git en Windows no crea el enlace simbólico `.claude/skills`, puedes copiar `.agents/skills/` o habilitar el modo desarrollador en Windows.
+
+### Antigravity (`mcp_config.json`)
 
 Añade el servidor `mtg-commander` en `~/.gemini/config/mcp_config.json` (en Windows: `%USERPROFILE%\.gemini\config\mcp_config.json`):
 
