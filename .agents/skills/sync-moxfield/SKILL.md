@@ -14,7 +14,7 @@ Importa o actualiza mazos públicos de Moxfield en `data/decks/<slug>/` usando e
 
 1. **Obtener los mazos**:
    - Si el usuario da una URL o ID de mazo concreto, llama a `get_moxfield_deck`.
-   - Si quiere sincronizar todos sus mazos, llama primero a `get_moxfield_user_decks` con su nombre de usuario y luego a `get_moxfield_deck` para cada mazo de formato Commander.
+   - Si quiere sincronizar todos sus mazos, consulta el nombre de usuario en `data/profile.md` (si no lo indicó explícitamente en el mensaje), llama primero a `get_moxfield_user_decks` y luego a `get_moxfield_deck` para cada mazo de formato Commander.
 2. **Normalizar carpeta**:
    - Usa un slug en minúsculas y con guiones para `data/decks/<slug>/` (ej. `atraxa-superfriends`).
 3. **Escribir `data/decks/<slug>/decklist.txt`**:

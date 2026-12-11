@@ -1,4 +1,4 @@
-﻿param(
+param(
     [switch]$UpdateMcp
 )
 
@@ -13,6 +13,9 @@ if ($UpdateMcp) {
 
 Write-Host "Creando carpeta data/..."
 New-Item -ItemType Directory -Force -Path data | Out-Null
+if (-not (Test-Path data\profile.md)) {
+    Copy-Item profile.example.md data\profile.md
+}
 
 Write-Host "Compilando mtg-mcp.exe..."
 go build -C mtg-mcp -o mtg-mcp.exe ./cmd/mtg-mcp

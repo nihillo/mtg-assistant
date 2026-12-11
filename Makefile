@@ -11,6 +11,7 @@ help:
 setup:
 	git submodule update --init --recursive
 	mkdir -p data
+	[ -f data/profile.md ] || cp profile.example.md data/profile.md
 	$(MAKE) build-mcp
 
 ## build-mcp: Compila el servidor MCP

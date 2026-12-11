@@ -7,9 +7,9 @@ Espacio de trabajo personal para mantener, analizar y mejorar mazos de **Magic: 
 - Consultas puntuales sobre **Standard** son posibles, pero no se mantienen listas de este formato aquí.
 
 ## Arquitectura híbrida (Moxfield + Git local)
-- **Usuario de Moxfield**: `nihillo`
 - **Moxfield** actúa como origen remoto / interfaz visual para editar y compartir mazos.
-- **`data/decks/`** es la copia local versionada en Git junto con el contexto estratégico que Moxfield no guarda:
+- **`data/`** almacena los datos personales del usuario (ignorada por el repositorio principal):
+  - `data/profile.md`: perfil del jugador (usuario de Moxfield y preferencias personales).
   - `data/decks/index.md`: inventario general de mazos.
   - `data/decks/<slug-del-mazo>/decklist.txt`: lista de cartas siempre en **inglés** (formato compatible con `validate_deck`).
   - `data/decks/<slug-del-mazo>/notes.md`: comandante, plan de victoria, *bracket* / *power level*, presupuesto, cartas en *considering* e historial de cambios.

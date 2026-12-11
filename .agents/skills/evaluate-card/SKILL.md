@@ -19,7 +19,8 @@ Analiza de forma rigurosa si una o varias cartas candidatas mejoran un mazo conc
    - Llama a `get_card_price` para conocer su precio aproximado (EUR).
    - Si tiene interacciones complejas o dudas de reglas, consulta `get_card_rulings`.
 2. **Leer el contexto del mazo local**:
-   - Lee `data/decks/<slug>/notes.md` (estrategia, *bracket*, presupuesto, restricciones) y `data/decks/<slug>/decklist.txt`.
+   - Consulta `data/profile.md` si existe para respetar tus preferencias globales (divisa, presupuesto habitual).
+   - Lee `data/decks/<slug>/notes.md` (estrategia, *bracket*, presupuesto específico, restricciones) y `data/decks/<slug>/decklist.txt`.
    - Comprueba primero la **identidad de color** respecto al comandante. Si no encaja, descártala de inmediato explicando el motivo.
 3. **Evaluar encaje y sinergia**:
    - Analiza qué rol cumple (ramp, robo, removal, wincon, pieza de sinergia, tierra).
