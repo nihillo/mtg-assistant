@@ -1,6 +1,6 @@
-# MTG Commander Workspace (Antigravity + `mtg-mcp`)
+# MTG Assistant
 
-Espacio de trabajo para gestionar, validar y analizar mazos de **Magic: The Gathering (Commander)** con Antigravity y el servidor MCP [`mtg-mcp`](https://github.com/nathanmartins/mtg-mcp).
+Espacio de trabajo para gestionar, validar y analizar mazos de **Magic: The Gathering (Commander)** con un asistente IA (Antigravity, GitHub Copilot, Claude Code, OpenCode) y el servidor MCP [`mtg-mcp`](https://github.com/nathanmartins/mtg-mcp).
 
 ## Estructura
 
@@ -23,7 +23,7 @@ Espacio de trabajo para gestionar, validar y analizar mazos de **Magic: The Gath
 
 ```bash
 git clone --recursive <URL-DE-ESTE-REPO>
-cd mtg
+cd mtg-assistant
 make setup
 ```
 
@@ -43,7 +43,7 @@ Requiere tener instaladas las *Xcode Command Line Tools* (`xcode-select --instal
 
 ```bash
 git clone --recursive <URL-DE-ESTE-REPO>
-cd mtg
+cd mtg-assistant
 make setup
 ```
 
@@ -62,7 +62,7 @@ make setup
 
 ```powershell
 git clone --recursive <URL-DE-ESTE-REPO>
-cd mtg
+cd mtg-assistant
 .\setup.ps1
 ```
 
@@ -103,7 +103,7 @@ Añade el servidor `mtg-commander` en `~/.gemini/config/mcp_config.json` (en Win
 {
   "mcpServers": {
     "mtg-commander": {
-      "command": "/ruta/absoluta/a/mtg/mtg-mcp/mtg-mcp",
+      "command": "/ruta/absoluta/a/mtg-assistant/mtg-mcp/mtg-mcp",
       "args": []
     }
   }
@@ -116,7 +116,7 @@ Añade el servidor `mtg-commander` en `~/.gemini/config/mcp_config.json` (en Win
 {
   "mcpServers": {
     "mtg-commander": {
-      "command": "C:\\ruta\\absoluta\\a\\mtg\\mtg-mcp\\mtg-mcp.exe",
+      "command": "C:\\ruta\\absoluta\\a\\mtg-assistant\\mtg-mcp\\mtg-mcp.exe",
       "args": []
     }
   }

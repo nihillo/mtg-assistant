@@ -1,4 +1,4 @@
-# Proyecto MTG Commander
+# MTG Assistant
 
 Espacio de trabajo personal para mantener, analizar y mejorar mazos de **Magic: The Gathering**.
 
