@@ -21,8 +21,8 @@ Importa o actualiza mazos públicos de Moxfield en `data/decks/<slug>/` usando e
    - Incluye primero la sección de comandante(s) y después el mainboard en formato estándar (`1 Nombre de Carta`) ordenado alfabéticamente por nombre de carta, compatible con `validate_deck`.
    - Si había una versión previa, resume qué cartas han entrado y salido respecto al archivo anterior.
 4. **Crear o conservar `data/decks/<slug>/notes.md`**:
-   - Si no existe, créalo con: comandante, enlace a Moxfield, identidad de color, espacio para *Bracket / Power Level*, plan de victoria, presupuesto y un *Changelog* con la fecha de importación.
-   - Si ya existe, **no sobrescribas** las notas estratégicas del usuario; añade solo la entrada en el *Changelog* si hubo cambios en la lista.
+   - Si no existe, créalo con: comandante, enlace a Moxfield, `Última actualización en Moxfield` (fecha `YYYY-MM-DD` de `Last Updated` devuelta por `get_moxfield_deck`), identidad de color, espacio para *Bracket / Power Level*, plan de victoria, presupuesto y un *Changelog* con la fecha de importación.
+   - Si ya existe, **no sobrescribas** las notas estratégicas del usuario; actualiza siempre el campo `- **Última actualización en Moxfield**: YYYY-MM-DD` con la fecha actual de Moxfield y añade una entrada en el *Changelog* si hubo cambios en la lista.
 5. **Actualizar `data/decks/index.md`**:
    - Añade o actualiza la fila del mazo en la tabla resumen.
 6. **Validación**:

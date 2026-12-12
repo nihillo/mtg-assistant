@@ -38,5 +38,5 @@ Comprueba que un mazo físico real está sincronizado con Moxfield, normaliza lo
 
 4. **Guardar el decklist real normalizado en local**:
    - Guarda en `data/decks/<slug>/decklist.txt` el **decklist real proporcionado por el usuario**, ya con todos los nombres en inglés: el comandante primero y el resto del mainboard ordenado alfabéticamente por nombre de carta (para facilitar los `git diff`).
-   - Actualiza la sección `## Changelog` en `data/decks/<slug>/notes.md` registrando la fecha de reconciliación y si quedaron cambios pendientes de subir a Moxfield (conservando intactas las notas estratégicas).
+   - Actualiza el campo `- **Última actualización en Moxfield**: YYYY-MM-DD` en `data/decks/<slug>/notes.md` con la fecha de `Last Updated` obtenida de `get_moxfield_deck`, y actualiza la sección `## Changelog` registrando la fecha de reconciliación y si quedaron cambios pendientes de subir a Moxfield (conservando intactas las notas estratégicas).
    - Ejecuta `validate_deck` sobre el mainboard (pasando el comandante en `commander` y usando solo la cara frontal en cartas con ` // ` para evitar falsos positivos) para confirmar que la lista real es válida en Commander.

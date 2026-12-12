@@ -12,7 +12,7 @@ Espacio de trabajo personal para mantener, analizar y mejorar mazos de **Magic: 
   - `data/profile.md`: perfil del jugador (usuario de Moxfield y preferencias personales).
   - `data/decks/index.md`: inventario general de mazos.
   - `data/decks/<slug-del-mazo>/decklist.txt`: lista de cartas siempre en **inglés** (formato compatible con `validate_deck`).
-  - `data/decks/<slug-del-mazo>/notes.md`: comandante, plan de victoria, *bracket* / *power level*, presupuesto, cartas en *considering* e historial de cambios.
+  - `data/decks/<slug-del-mazo>/notes.md`: comandante, plan de victoria, *bracket* / *power level*, presupuesto, cartas en *considering*, `Última actualización en Moxfield` (actualizar siempre que se compruebe o sincronice con Moxfield) e historial de cambios.
 
 ## Uso obligatorio del servidor MCP (`mtg-commander`)
 - **No inventes ni confíes solo en memoria** para texto Oracle, reglas, legalidad o precios.
