@@ -5,7 +5,7 @@ Espacio de trabajo para gestionar, validar y analizar mazos de **Magic: The Gath
 ## Estructura
 
 - `AGENTS.md` (y `CLAUDE.md` como referencia): instrucciones del proyecto compartidas entre asistentes.
-- `.agents/skills/` (con enlace en `.claude/skills`): skills reutilizables (`sync-moxfield`, `reconcile-deck`, `evaluate-card`, `analyze-mana-curve`).
+- `.agents/skills/` (con enlace en `.claude/skills`): skills reutilizables (`sync-moxfield`, `reconcile-deck`, `evaluate-card`, `evaluate-batch`, `analyze-mana-curve`).
 - `mtg-mcp/`: submódulo de terceros con el servidor MCP.
 - `data/`: datos personales del usuario (`data/decks/`, etc.). Ignorada por este repositorio para que puedas usarla como carpeta normal o como tu propio repositorio Git privado.
 
